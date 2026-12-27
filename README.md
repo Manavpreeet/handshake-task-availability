@@ -77,7 +77,7 @@ If the task count is missing, the state is "Can't check tasks". It never falls b
 
 ## How AI was used
 
-Claude Code (Anthropic) wrote the code, interface text, tests and documentation from a written brief, and ran the tests and the deploy. It followed Vercel's published React, composition, interface and writing guidelines. The problem is one Manavpreet ran into himself.
+Claude Code (Anthropic) wrote the code, interface text, tests and documentation from a written brief, and ran the tests and the deploy. It followed Vercel's published React, composition, interface and writing guidelines. The problem is one Manavpreet ran into while using Handshake AI.
 
 ## Assumptions
 
